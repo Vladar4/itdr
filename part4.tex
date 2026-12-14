@@ -31,7 +31,7 @@ Written in Runic and found in Tomes and Scrolls, \textbf{Spells} require a few m
 \index{Spellburn}
 \paragraph{Prepared Spells and Spellburn}
 
-Casting a Prepared Spell as an action causes \mbox{Spellburn} \mbox{Damage} \textbf{to the caster} equal to \textbf{2hp per Spell Circle ignoring Armour}. At 0hp, Spellburn targets WIL \mbox{instead} of STR: pass a \save{WIL} to avoid Critical Spellburn or be Stunned for the next turn.
+Casting a Prepared Spell as an action deals \mbox{Spellburn} \mbox{Damage} \textbf{to the caster} equal to \textbf{2hp per Spell Circle ignoring Armour} in the process. At 0hp, Spellburn targets WIL \mbox{instead} of STR: pass a \save{WIL} to avoid Critical Spellburn or be Stunned for the next turn.
 
 \vspace{-0.5ex}
 \begin{dbox}
@@ -44,15 +44,15 @@ Casting a Prepared Spell as an action causes \mbox{Spellburn} \mbox{Damage} \tex
 \index{Spells!signature}
 \index{Signature Spells|see {Spells, signature}}
 \paragraph{Signature Spells}
-Each time you take Mystic Feature, choose an additional Spell to cast without preparation and at half its cost (\textbf{1hp per Spell Circle ignoring Armour}).
+Each time you take Mystic Feature, choose an additional Spell to cast without preparation and at half Spellburn (\textbf{1hp per Spell Circle ignoring Armour}).
 
 \index{Scroll Activation}
 \paragraph{Scroll Activation}
-If needed, Mystics can activate a Scroll as an action. The Spell is cast as \textbf{Signature}, destroying the Scroll.
+If needed, Mystics can activate a Scroll like a \textbf{Signature} Spell, even in armour, destroying the Scroll.
 
 \begin{dbox}
 	\paragraph{Amateur Scroll Activation (optional)}
-	If the Circle is \textbf{lower} than their Level, non-mystics can succeed on a \save{WIL} to cast the Spell as \mbox{\textbf{Prepared}}, or botch it, suffering a \textbf{Magic Mishap}\footnotemark[1] \mbox{instead.} The Scroll is destroyed in either case.
+	If the Circle is \textbf{lower} than their Level, non-Mystics can succeed on a \save{WIL} to cast the Spell at \textbf{Prepared} cost, or botch it, suffering a \textbf{Magic Mishap}\footnotemark[1] \mbox{instead.} The Scroll is destroyed in either case.
 \end{dbox}
 
 \begin{dbox}
@@ -64,25 +64,30 @@ If needed, Mystics can activate a Scroll as an action. The Spell is cast as \tex
 
 
 \index{Spells!ongoing effects}
-\subparagraph{Ongoing Effects} of any Spell last while you are conscious, or until you cast a new Spell, but summoned extraplanar beings remain. When taking Damage, succeed on a \save{WIL} to maintain the Spell.
+\subparagraph{Ongoing Effects} last for the stated duration or, if none, until you fall unconscious or cast another Spell. When taking Damage, succeed on a \save{WIL} to maintain concentration.
 
-\index{Spells!persistent}
-\index{Persistent Spells|see {Spells, persistent}}
-\subparagraph{Persistent Spells} have their effects last as long as you wish or until you cast the same Spell again. You can sustain up to \textbf{2~$\times$~Mystic Level} simultaneously.
+\index{Spells!lasting changes}
+\subparagraph{Lasting Changes} and summoned beings remain.
+
+\index{Spells!persistent effects}
+\subparagraph{Persistent Effects} last as long as you wish or until you cast the same Spell or Cantrip again. You can sustain up to \textbf{2~$\times$~Mystic Level} simultaneously.
+
 
 \index{Spells!dispel}
 \index{Dispel|see {Spells, dispel}}
 \paragraph{Dispel}
-The Focus can be used to \textbf{dispel} the ongoing effect of another Mystic's Spell unless they pass a \save{WIL}. If their Mystic Level is higher than yours, they get an Advantage.
+You can use the Focus to \textbf{dispel} other Mystics' \mbox{ongoing} effects, unless they pass a \save{WIL}, with Advantage if your Mystic Level is lower than theirs.
 
-Dispelling a Persistent Spell requires \textbf{you} to make a \save{WIL} instead. On fail the Spell stays, and you suffer WIL~Loss based on the Spell Circle: from d2 (Cantrip) to d12 (\nth{5} Circle). If your Mystic Level is higher than the Spell Circle, you have an Advantage.
+Dispelling a \textbf{Persistent} effect requires \textbf{you} to pass a \save{WIL} instead, with Disadvantage if your Mystic Level is lower than the Spell Circle. On a fail, the effect stays, and you suffer WIL~Loss based on the Spell Circle: from d2 (Cantrip) to d12 (\nth{5} Circle).
+
+\vfill
 
 %\vspace{-0.5ex}
 {\hfill
-\dimage[keepaspectratio,height=352pt]{magic4}{352pt}
+\dimage[keepaspectratio,height=350pt]{magic4}{350pt}%{370pt}
 \hfill}
 
-\enlargethispage{5ex}
+\enlargethispage{1.25\baselineskip}
 
 \break
 
@@ -98,6 +103,11 @@ Dispelling a Persistent Spell requires \textbf{you} to make a \save{WIL} instead
 %\vspace{1ex}
 %\hrule
 %\vspace{1ex}
+\textbf{Area/Sphere:} diameter;
+\textbf{Cone:} length, base is \sfrac{1}{2} this;
+\textbf{Line:} length, a step thick; \textbf{Wall:} line about 15~ft tall.
+
+
 If not specified, the Spell affects a single target that you can see in your vicinity.
 %\end{dbox}
 
@@ -120,15 +130,7 @@ If not specified, the Spell affects a single target that you can see in your vic
 \index{Spells!random}
 \index{Random Spells|see {Spells, random}}
 
-\begin{comment}
-~\\
-\header{Random 30 Spells}
-\begin{dtable}[L]
-d3~$\times$10~+~d10 (treat 10 as 0)
-\end{dtable}
-\end{comment}
-
-\skipline
+\skipline[0.5\baselineskip]
 \header{Random 36 Spells}\vspace*{1ex}
 \begin{dtable}[cC|cC|cC]
 	\textbf{d6,d6} & \textbf{Spell} & \textbf{d6,d6} & \textbf{Spell} & \textbf{d6,d6} & \textbf{Spell} \\
@@ -148,13 +150,13 @@ d3~$\times$10~+~d10 (treat 10 as 0)
 	2,6  & 12 & 4,6 & 24 & 6,6 & 36 \\
 \end{dtable}
 
-\skipline
-\header{Random 40 Spells}\vspace*{1ex}
-\begin{dtable}[L]
-d4~$\times$10~+~d10 (treat 10 as 0)
-\end{dtable}
+\skipline[0.25\baselineskip]
+\settowidth{\tmplen}{\textbf{Random 40 Spells}\quad}
+\skipline[0.1\baselineskip]
+\subparagraph{Random 40 Spells}\quad
+{\setlength{\fboxsep}{1pt}\colorbox{dColor1}{\makebox[\dimexpr\linewidth-\tmplen][l]{(d4~$-$~1)~$\times$10~+~d10}}}
 
-\skipline
+\skipline[0.75\baselineskip]
 \header{Random 48 Spells}\vspace*{1ex}
 \begin{dtable}[cC|cC|cC]
 	\textbf{d6,d8} & \textbf{Spell} & \textbf{d6,d8} & \textbf{Spell} & \textbf{d6,d8} & \textbf{Spell} \\
@@ -192,19 +194,19 @@ The Referee may provide Mystics with a list of Spells for their Tome or use the 
 	\item \spell{Acid Splash} An orb deals d4 Acid Damage and lightly corrodes wood.
 	\item \spell{Arcane Mark} Inscribe a personal Rune (visible or invisible). Persistent.
 	\item \spell{Daze} A humanoid must pass a \save{WIL} or be Stunned for the next turn.
-	\item \spell{Detect Magic} Detects Spell effects and magic items in your vicinity (detection is blocked by walls, doors, etc.).
+	\item \spell{Detect Magic} Detect Spell effects and magic items in your vicinity (detection is blocked by walls, doors, etc.).
 	\item \spell{Detect Poison} Touch to detect poison in one creature or small object.
-	\item \spell{Disrupt Undead} Deals d4 Damage to one \mbox{undead}, ignoring Armour and resistances.
-	\item \spell{Flare} Sends up a flare that can be seen from afar. If shot at a target, deals d4 Fire Damage.
-	\item \spell{Ghost Sound} Throws voice, figment sounds, or whispers a message to someone you can see.
+	\item \spell{Disrupt Undead} Deal d4 Damage to a single undead, ignoring Armour and resistances.
+	\item \spell{Flare} Send up a flare that can be seen from afar. If shot at a target, it deals d4 Fire Damage.
+	\item \spell{Ghost Sound} Throw voice, figment sounds, or whisper a message to someone you can see.
 	\item \spell{Guided Strike} The target gains bonus weapon Damage die on this turn's attack.
 	\item \spell{Hide} Touch one item that could fit in the palm of your hand to make it invisible. Persistent.
 	\item \spell{Jinx} Impair a humanoid's attack next turn.
 	\item \spell{Light/Douse} An object that you are holding sheds light as a torch, or one light source in your vicinity no bigger than a torch is extinguished.
 	\item \spell{Magic Hand} 5-pound telekinesis.
-	\item \spell{Mending} Minor repairs to an object by touch.
+	\item \spell{Mending} Minor repairs to an object by touch. Lasting.
 	\item \spell{Mute} A humanoid that you touch is muted for the next turn.
-	\item \spell{Prestidigitation} Performs minor tricks, creates or conceals one minor sensory effect.
+	\item \spell{Prestidigitation} Perform minor tricks, create or conceal one minor sensory effect.
 	\item \spell{Provocation} A creature must pass a \save{WIL} or be provoked to attack you.
 	\item \spell{Ray of Frost} A ray deals d4 Cold Damage.
 	\item \spell{Resistance} Touched creature ignores normally annoying effects such as sweltering heat, itchy skin diseases, or a sandstorm. Persistent.
@@ -221,7 +223,7 @@ The Referee may provide Mystics with a list of Spells for their Tome or use the 
 \def \spellcircle {1}
 \begin{enumerate}
 	\item \spell{Alarm} Intruders set off an alarm audible only to you. Persistent.
-	\item \spell{Animate Rope} Makes a rope move at your command.
+	\item \spell{Animate Rope} Make a rope move at your command.
 	\item \spell{Burning Hands} d6 Fire Damage in a small cone.
 	\item \spell{Camouflage} Everyone adjacent to you is difficult to notice and track.
 	\item \spell{Cause Fear} \save{WIL} or the creature flees until passing a \save{WIL} at the end of their turn.
@@ -230,38 +232,38 @@ The Referee may provide Mystics with a list of Spells for their Tome or use the 
 	\item \spell{Colour Spray} \save{DEX} or the target is Blinded on the next turn.
 	\item \spell{Comprehend Languages} You understand all spoken and written languages.
 	\item \spell{Courage} Until Rest, a willing creature is immune to fear but unable to retreat from battle.
-	\item \spell{Detect Dead} Reveals corpses and undead beings in your vicinity.
-	\item \spell{Detect Secret Doors} Reveals hidden doors in your vicinity.
+	\item \spell{Detect Dead} Reveal corpses and undead beings in your vicinity.
+	\item \spell{Detect Secret Doors} Reveal hidden doors in your vicinity.
 	\item \spell{Disguise Self} Change your facial appearance.
 	\item \spell{Endure Elements} Everyone adjacent to you can exist comfortably in hot or cold environments.
-	\item \spell{Enlarge/Reduce} A humanoid that you touch doubles or halves in size Raising or Lowering their weapon Damage dice respectively. The target could choose to avoid effects with a~\save{STR}.\tight
-	\item \spell{Erase} Mundane or magical writing vanishes when you touch it.
+	\item \spell{Enlarge/Reduce} A humanoid that you touch doubles or halves in size, Raising or Lowering their weapon Damage dice respectively. The target could choose to avoid effects with a~\save{STR}.\tight
+	\item \spell{Erase} Mundane or magical writing vanishes when you touch it. Lasting.
 	\item \spell{Expeditious Retreat} You run twice as fast.
 	\item \spell{Feather Fall} Objects or creatures in a small sphere fall slowly.
-	\item \spell{Floating Disk} Creates a 3-ft-wide horizontal disk that holds 100~lb, floats 3~ft off the ground, and slowly moves by your command.
+	\item \spell{Floating Disk} Create a 3-ft-wide horizontal disk that holds 100~lb, floats 3~ft off the ground, and slowly moves by your command.
 	\item \spell{Glue} One object gets stuck to another one. When cast on a creature, they need to succeed on a \save{STR} or cannot move.
 	
 	\vfill
 	\break
 	
-	\item \spell{Grease} Makes a small area or one object slippery. \save{DEX} to avoid slipping.
-	\item \spell{Gust of Wind} Blows away or knocks down stuff in a medium cone. A \save{STR} to resist.
+	\item \spell{Grease} A small area or a single object becomes slippery. Pass a \save{DEX} when moving through it or immediately end your turn Prone.
+	\item \spell{Gust of Wind} Blow away or knock down stuff in a medium cone. A \save{STR} to resist.
 	\item \spell{Hideous Laughter} \save{WIL} or a humanoid laughs, Impairing their attacks for the duration.
-	\item \spell{Hold Portal} Holds a door shut.
+	\item \spell{Hold Portal} Hold a door shut.
 	\item \spell{Hypnotism} Fascinate d6 creatures that fail a \save{WIL}. In combat, their attacks on the next turn are Impaired.
-	\item \spell{Identify} Unveils basic properties of a magical item you hold, such as how to activate it and its general effect. Details of workings, hidden properties, curses, etc. are not revealed.
+	\item \spell{Identify} Unveil basic properties of a magical item you hold, such as how to activate it and its general effect. Details of workings, hidden properties, curses, etc. are not revealed.
 	\item \spell{Jump} A creature can jump twice as far and high.
 	\item \spell{Magic Missile} d4 Damage, goes around corners, ignores Armour.
-	\item \spell{Mount} Summons a riding horse. It disappears after taking any Damage.
+	\item \spell{Mount} Summon a riding horse. It disappears after taking any Damage.
 	\item \spell{Obscuring Mist} Fog obscures a small area around you. Ranged attacks are Impaired.
 	\item \spell{Protection} You ignore the next instance of harm from a specific source.
 	\item \spell{Pyrotechnics} Spread or extinguish fire, turn it into blinding light or choking smoke.
 	\item \spell{Shield} An invisible disk grants you +1 Armour and blocks Magic Missiles.
 	\item \spell{Shocking Grasp} Touch for d6 Electricity \mbox{Damage}, ignoring Armour.
-	\item \spell{Silent Image} Creates a minor motionless \mbox{illusion} of your design.
-	\item \spell{Sleep} Puts d6 relaxed living creatures into a slumber and others feel lethargic, Lowering their \mbox{Damage} dice.
-	\item \spell{Summon Creature} Calls an unintelligent extraplanar creature up to the size of a small dog. It holds no loyalty to you.
-	\item \spell{Swarm} Summons a swarm of bats, rats, or spiders. Harmless, but distracting.
+	\item \spell{Silent Image} Create a minor motionless \mbox{illusion} of your design.
+	\item \spell{Sleep} Put d6 relaxed living creatures into a slumber; others feel lethargic, Lowering their Damage dice.
+	\item \spell{Summon Creature} Call an unintelligent extraplanar creature up to the size of a small dog. It holds no loyalty to you.
+	\item \spell{Swarm} Summon a swarm of bats, rats, or spiders. Harmless, but distracting.
 	\item \spell{True Strike} The target of your next attack must succeed on a \save{DEX}, or the attack ignores HP going directly for the STR Score.
 	\item \spell{Unseen Servant} An invisible force (STR~5, 1hp, cannot attack) obeys your commands.
 \end{enumerate}
@@ -275,54 +277,54 @@ The Referee may provide Mystics with a list of Spells for their Tome or use the 
 \index{Spells!\nth{2} Circle}
 \def \spellcircle {2}
 \begin{enumerate}
-	\item \spell{Acid Arrow} d6 Acid Damage now and a d4~STR Loss (affected by Armour) at the end of the next turn unless washed off.
+	\item \spell{Acid Arrow} d6 Acid Damage now and a d4~STR Loss (affected by Armour) at the end of the next turn unless washed off as an action.
 	\item \spell{Alter Self} Take on a form of a similar creature.
 	\item \spell{Arcane Lock} Magically lock a portal or chest by touching it. Persistent.
 	\item \spell{Arcane Sight} Magical auras in a medium sphere become visible to you, even through walls and other obstacles, revealing the most general information of their nature.
 	\item \spell{Bear's Endurance} A creature gains Armour~2.
 	\item \spell{Blindness} \save{STR} or Blinded until Rest.
-	\item \spell{Blur} Your details cannot be seen. Attacks against you are Impaired.
+	\item \spell{Blur} Your details cannot be seen, and attacks against you are Impaired.
 	\item \spell{Bull's Strength} Grant Unarmed melee d8 Damage and Advantage on \saves{STR}.
-	\item \spell{Cat's Grace} Grant Advantage on \saves{DEX}, Ranged weapon Damage dice are Raised.
-	\item \spell{Command Undead} An undead creature must pass a \save{WIL} or obeys your command.
+	\item \spell{Cat's Grace} Grant Advantage on \saves{DEX} and Raise Ranged weapon Damage dice.
+	\item \spell{Command Undead} An undead creature must pass a \save{WIL} or obey your command.
 	\item \spell{Continual Flame} Touched object lights up like a permanent, heatless torch. Persistent.
-	\item \spell{Darkness} Creates a medium area of supernatural shadow.
+	\item \spell{Darkness} Create a medium area of supernatural shadow.
 	\item \spell{Darkvision} See in natural darkness in your vicinity.
-	\item \spell{Deafness} Deafens everyone in a medium area.
-	\item \spell{Detect Thoughts} \save{WIL} or else allows \mbox{``listening''} to surface thoughts of the target.
-	\item \spell{False Life} Regain any lost STR, but it vanishes again in d6 minutes or if you cast another Spell.
-	\item \spell{Flaming Sphere} Creates a rolling ball of fire, d4 Fire Damage to all adjacent. Each turn you can choose the direction of its movement. After dealing its Damage, it stops for this turn.
-%v2.4	\item \spell{Flaming Sphere} Creates a rolling ball of fire, d8 Fire Damage on a failed \save{DEX}. Each turn you can choose the direction of its movement. After dealing its Damage, it stops for this turn.
+	\item \spell{Deafness} Deafen everyone in a medium area.
+	\item \spell{Detect Thoughts} Listen to the surface thoughts of a target that fails a \save{WIL}.
+	\item \spell{False Life} Regain any lost STR, but it vanishes again in d6 turns or if you cast another Spell.
+	\item \spell{Flaming Sphere} Create a rolling ball of fire, d4 Fire Damage to all adjacent. Each turn you can choose the direction of its movement. After dealing its Damage, it stops for this turn.
+%v2.4	\item \spell{Flaming Sphere} Create a rolling ball of fire, d8 Fire Damage on a failed \save{DEX}. Each turn you can choose the direction of its movement. After dealing its Damage, it stops for this turn.
 	\item \spell{Fog Cloud} Fog obscures vision over a large area. Ranged attacks through it are Impaired.
-	\item \spell{Ghoul Touch} \save{STR} or Stunned until passing a  \save{STR} at the end of their turn, exuding stench that makes those nearby sickened.
-	\item \spell{Glitterdust} \save{DEX} or Enhance attacks at targeted creature. Reveals Invisible target.
+	\item \spell{Ghoul Touch} \save{STR} or Stunned until passing a \save{STR} at the end of their turn, exuding stench that makes those nearby sickened.
+	\item \spell{Glitterdust} \save{DEX} or the target is revealed if Invisible, and attacks against it are Enhanced.
 	\item \spell{Heat Metal} Heat one metal object red-hot. Each turn it causes d6 Fire Damage on touch.
 	\item \spell{Heroism} A creature can reroll one Damage die or 20 on a Save once before Rest. Persistent.
-	\item \spell{Hex} Bestows a Disadvantage on the next Save.
+	\item \spell{Hex} Bestow a Disadvantage on the next Save.
 	\item \spell{Invisibility} A target is Invisible until it attacks.
 	\item \spell{Knock} A loud knock opens locks and doors.
 	\item \spell{Levitate} The target moves up and down at your will, floating down safely afterwards. \mbox{A \save{WIL} to levitate targets heavier than you.}
-	\item \spell{Locate Object} Directs toward the object.
+	\item \spell{Locate Object} Indicate the direction toward the closest object of a type you name.
 	\item \spell{Magic Mouth} Touch an object to make it speak once or each time when triggered. Persistent.
 	\item \spell{Magic Weapon} Touch a weapon to make it Magical (Raise Damage die (up to d10), ignore all supernatural resistances) for the duration.
 	\item \spell{Minor Illusion} Conjure an image with sound.
-	\item \spell{Mirror Image} Creates d4 decoy duplicates of you. The duplicate disappears when hit.
+	\item \spell{Mirror Image} Create d4 decoy duplicates of you. The duplicate disappears when hit.
 	\item \spell{Owl's Wisdom} Grant heightened senses of perception and Advantage on \saves{WIL}.
-	\item \spell{Phantom Trap} Makes an object seem trapped. Persistent.
+	\item \spell{Phantom Trap} Make an object seem trapped. Persistent.
 	\item \spell{Protection from Arrows} Touched creature is immune to mundane ranged attacks.
 	\item \spell{Rage} Creature's attacks are Enhanced, but so are attacks against them.
 	\item \spell{Ray of Enfeeblement} \save{DEX} or all attacks Impaired until Rest.
 	\item \spell{Resist Element} A specific type of elemental Damage that one creature takes is Impaired.
 	\item \spell{Rope Trick} A rope leads to extradimensional space accommodating up to six creatures.
-	\item \spell{Scorching Ray} Deals d8 Fire Damage.
+	\item \spell{Scorching Ray} A ray deals d8 Fire Damage.
 	\item \spell{Shatter} Sonic vibration causes d6 Blast Damage ignoring Armour to anything adjacent to you. Objects or crystalline creatures take d12 Blast Damage ignoring Armour instead.
 	\item \spell{Silence} No sounds could be produced in a medium area, including Spell casting.
 	\item \spell{Speak with Dead} A corpse answers three questions before crumbling to dust. Answers must be truthful, might be cryptic, and will be based on the target's lifetime knowledge.
-	\item \spell{Spectral Hand} Creates a disembodied glowing hand to deliver one of your touch Spells as an action on one of your next turns.
+	\item \spell{Spectral Hand} Create a disembodied glowing hand to deliver one of your ``touch'' Spells as an action on one of your next turns.
 	\item \spell{Spider Climb} You walk on walls and ceilings.
-	\item \spell{Summon Beast} Calls an intelligent extraplanar beast. It holds no loyalty to you.
+	\item \spell{Summon Beast} Call an intelligent extraplanar beast. It holds no loyalty to you.
 	\item \spell{Touch of Idiocy} \save{STR} or lose d6 WIL.
-	\item \spell{Web} Fills a medium area with sticky spiderwebs. \save{STR} or cannot move on this turn.
+	\item \spell{Web} Fill a medium area with sticky spiderwebs. \save{STR} each turn or cannot move.
 	\item \spell{Whispering Wind} Send a short message within a mile to a known recipient or a group.
 \end{enumerate}
 
@@ -338,41 +340,41 @@ The Referee may provide Mystics with a list of Spells for their Tome or use the 
 	\item \spell{Blink} Each turn you have a 50\% chance to vanish and reappear on your next turn, avoiding the next attack against you.
 	\item \spell{Clairaudience/Clairvoyance} Hear or see at a distance or through a wall as if you were there.
 	\item \spell{Daylight} A large area of bright light strong enough to overwhelm even magical darkness.
-	\item \spell{Deep Slumber} Puts d6 living creatures that fail their \save{WIL} to sleep until the Spell is broken or creatures take Damage.
+	\item \spell{Deep Slumber} Put d6 living creatures that fail their \save{WIL} to sleep until the Spell is broken or creatures take Damage.
 	\item \spell{Displacement} Gain Advantage on Critical Damage Saves. Persistent.
-	\item \spell{Dream} Sends a message to anyone sleeping.
+	\item \spell{Dream} Send a message to anyone sleeping.
 	\item \spell{Explosive Runes} Inscribe Runes that deal d10 Blast Damage when read or touched, disappearing afterwards. Persistent.
 	\item \spell{Fireball} Deal d10 Fire Damage within a medium sphere.
 	\item \spell{Flame Arrows} Ally's missiles deal bonus d6 Fire Damage.
 	\item \spell{Fly} A creature flies.
 	\item \spell{Gaseous Form} A willing creature becomes \mbox{insubstantial} and can fly slowly. The target or caster can end the effect at will. Persistent.
-	\item \spell{Halt Undead} Immobilizes all undead in your vicinity who failed their \save{WIL}.
+	\item \spell{Halt Undead} Immobilize all undead in your vicinity who failed their \save{WIL}.
 	\item \spell{Haste/Slow} One creature moves at double or half speed, gains +1 or --1~Armour, and Advantage/Disadvantage on \saves{DEX} respectively.
-	\item \spell{Hold Person} Stuns one humanoid until passing a \save{STR} at the end of their turn.
+	\item \spell{Hold Person} Stun one humanoid until passing a \save{STR} at the end of their turn.
 	\item \spell{Illusory Script} Touch a page to change or hide its real content that only an intended reader can decipher. Persistent.
 	\item \spell{Invisibility Sphere} The target and everyone within a small sphere nearby are Invisible until they attack or step away too far from the target.
-	\item \spell{Keen Edge} The next attack with this melee weapon ignores HP and goes directly for the STR Score.
-	\item \spell{Lightning Bolt} d8 Electricity Damage to all in a line ignoring Armour.
+	\item \spell{Keen Edge} The next attack with the chosen melee weapon ignores HP and goes directly for the STR Score.
+	\item \spell{Lightning Bolt} d8 Electricity Damage to all in a medium line ignoring Armour.
 
 	\vfill
 	\break
 
-	\item \spell{Magic Circle} Prevents a certain type of unnatural beings (extraplanar, undead, etc.) from entering or leaving unless they pass a \save{WIL}. Fits one creature. Persistent.
+	\item \spell{Magic Circle} Inscribe a circle preventing a certain type of unnatural being (extraplanar, undead, etc.) from entering or leaving unless they pass a \save{WIL}. Fits one creature. Persistent.
 	\item \spell{Major Illusion} Conjure an image with sound, smell, and thermal effects. This also could be used to disguise the appearance of one creature.
-	\item \spell{Obfuscate} Hides one target from \mbox{divination} and scrying or misleads such attempts. \mbox{Persistent.}
-	\item \spell{See Invisibility} Reveals Invisible creatures and objects in your vicinity.
-	\item \spell{Sepia Snake Sigil} Inscribe a small text symbol that Stuns reader until a \save{WIL} at the end of their turn. Persistent.
+	\item \spell{Obfuscate} Hide one target from \mbox{divination} and scrying or mislead such attempts. \mbox{Persistent.}
+	\item \spell{See Invisibility} Reveal Invisible creatures and objects in your vicinity.
+	\item \spell{Sepia Snake Sigil} Inscribe a small text symbol that Stuns the reader until they pass a \save{WIL} at the end of their turn. Persistent.
 	\item \spell{Shout} Everyone within a medium cone is deafened for one turn and takes d8 Damage.
-	\item \spell{Shrink Item} Touch a non-magical object to shrink it to one-sixteenth of its size and weight.
-	\item \spell{Sleet Storm} Flames are doused, and ranged attacks are Impaired in a large area. A \save{DEX} to avoid slipping.
+	\item \spell{Shrink Item} Touch a non-magical object to shrink it to one-sixteenth of its size and weight. Persistent.
+	\item \spell{Sleet Storm} Flames are doused, and ranged attacks are Impaired in a large area. Pass a \save{DEX} when moving through it or immediately end your turn Prone.
 	\item \spell{Stinking Cloud} Nauseating vapours fill a medium area. Anyone inside the cloud must pass a \save{STR} or vomit, gaining Disadvantage on the next Save. The Save is repeated at the start of each turn for those staying in the area.
 	\item \spell{Suggestion} \save{WIL} or the target that understands you is compelled to follow the uttered course of action. Saves against actions that are harmful to the target are rolled with Advantage.
-	\item \spell{Summon Gate} Calls out to any extraplanar being that wishes to enter our plane. You have no choice which being answers, and it holds no loyalty to you.
-	\item \spell{Tiny Hut} Creates a shelter for ten creatures.
+	\item \spell{Summon Gate} Call out to any extraplanar being that wishes to enter our plane. You have no choice which being answers, and it holds no loyalty to you.
+	\item \spell{Tiny Hut} Create a simple shelter that fits ten people and lasts for a day.
 	\item \spell{Tongues} You can speak any language.
 	\item \spell{Vampiric Touch} On a failed \save{STR}, a living creature loses d6~STR, and you restore all HP.
 	\item \spell{Water Breathing} Creatures chosen by you can breathe underwater.
-	\item \spell{Wind Wall} A line of strong wind deflects arrows, smaller creatures, and gases.
+	\item \spell{Wind Wall} A medium wall of strong wind deflects arrows, smaller creatures, and gases.
 \end{enumerate}
 
 \index[spells]{Slow|see {Haste/Slow}}
@@ -384,42 +386,42 @@ The Referee may provide Mystics with a list of Spells for their Tome or use the 
 \index{Spells!\nth{4} Circle}
 \def \spellcircle {4}
 \begin{enumerate}
-	\item \spell{Animate Dead} Creates up to d4 undead skeletons and zombies from corpses. You have \mbox{control} over them while the Spell lasts.
-	\item \spell{Arcane Eye} Creates an invisible floating eye you can see through and control. You can also cast your Cantrips through it.
+	\item \spell{Animate Dead} Create up to d4 undead skeletons and zombies from corpses. You have \mbox{control} over them while the Spell lasts.
+	\item \spell{Arcane Eye} Create an invisible floating eye you can see through and control. You can also cast your Cantrips through it.
 	\item \spell{Bestow Curse} The target gains Disadvantage on all Saves until Healed.
 	\item \spell{Cause Panic} Creatures within a large cone must pass a \save{WIL} or flee for the duration.
-	\item \spell{Chain Lightning} Strikes d10 targets for d10 Electricity Damage each ignoring Armour.
-	\item \spell{Charm Creature} \save{WIL} or a creature treats you as an ally.
+	\item \spell{Chain Lightning} Strike d10 targets for d10 Electricity Damage each ignoring Armour.
+	\item \spell{Charm Creature} \save{WIL} or a creature treats you as an ally, even in combat.
 	\item \spell{Confusion} Creatures in a medium area who failed a \save{WIL} behave oddly. In combat, roll a d4 on their turn, 1: attack their allies, 2--3: do nothing, 4: attack their enemies.
-	\item \spell{Contagion} Infects a living creature with a horrible disease, reducing one Ability Score by d6 immediately and every morning until Healed.
+	\item \spell{Contagion} Infect a living creature with a horrible disease, reducing one Ability Score by d6 immediately and every morning until Healed.
 	\item \spell{Create Water} A spring starts spilling water from the ground or wall.
-	\item \spell{Crushing Despair} Everyone in a large area makes a \save{WIL} or their attacks are Impaired.
-	\item \spell{Detect Scrying} Alerts you of the magical eavesdropping.
-	\item \spell{Dimension Door} Teleports you within a medium distance.
-	\item \spell{Dimensional Anchor} Bars extradimensional movement in your vicinity.
+	\item \spell{Crushing Despair} Everyone in a large area who fails a \save{WIL} has their attacks Impaired.
+	\item \spell{Detect Scrying} Get alerted to magical eavesdropping.
+	\item \spell{Dimension Door} Teleport yourself within a medium distance.
+	\item \spell{Dimensional Anchor} Bar extradimensional movement in your vicinity.
 	\item \spell{Fire Shield} Creatures attacking you in melee take d6 Fire Damage; you are immune to Fire and Cold Damage.
 	\item \spell{Fire Trap} Touch to trap an object or a door. Opening it deals d12 Fire Damage. Persistent.
-	\item \spell{Globe of Invulnerability} Stops Spells up to the \nth{3} Circle inside a small sphere.
-	\item \spell{Illusory Terrain} Change the visual appearance of one terrain type, wall, floor, ceiling, etc.
-	\item \spell{Locate Creature} Indicates the direction to a familiar creature.
-	\item \spell{Minor Creation} Creates one small cloth or a wooden object. Persistent.
+	\item \spell{Globe of Invulnerability} Stop Spells up to the \nth{3} Circle inside a small sphere.
+	\item \spell{Illusory Terrain} Alter the appearance of one terrain type, wall, floor, ceiling, etc. Persistent.
+	\item \spell{Locate Creature} Indicate the direction to a familiar creature.
+	\item \spell{Minor Creation} Create one small cloth or wooden object. Persistent.
 	\item \spell{Nightmare} \save{WIL} each night or the target wakes with half its HP and will not recover them until they have a full night's sleep without Nightmares. Persistent.
 	\item \spell{Phantasmal Killer} A fearsome, invincible illusion that only the target can see. Attacks for d10 Damage before disappearing. On Critical Damage, the target must succeed on a \save{WIL} or die from terror.\tight
-	\item \spell{Polymorph} Gives one willing creature a new permanent form. The target keeps their Ability Scores and HP while gaining abilities and limitations of the new form, except for supernatural powers, resistances, etc. and cannot be polymorphed again for a day. Pass a \save{WIL} to achieve the exact desired appearance, otherwise, it will deviate in a random manner.
+	\item \spell{Polymorph} Give one willing creature a new permanent form. The target keeps their Ability Scores and HP while gaining abilities and limitations of the new form, except for supernatural powers, resistances, etc., and cannot be polymorphed again for a day. Pass a \save{WIL} to achieve the exact desired appearance, otherwise it will deviate randomly. Lasting.
 	\item \spell{Rainbow Pattern} Lights fascinate creatures that can see you. In combat, they are Stunned until passing a \save{WIL} at the end of their turn. After passing the Save, they are immune to the effect until the Spell is cast again.
 	\item \spell{Remove Curse} Touch a creature to free it from any magical Disadvantages or Impairments.
 	\item \spell{Resilient Sphere} A force globe protects but traps one creature. Pass a \save{DEX} to avoid it.
-	\item \spell{Scrying} Spies on the target from a distance.
-	\item \spell{Secure Shelter} Creates a sturdy cottage.
-	\item \spell{Sending} Instantly delivers a short message anywhere. A recipient can send back a short \mbox{answer}.
-	\item \spell{Solid Fog} Blocks vision and slows movement in a large area.
-	\item \spell{Stone Shape} Sculpts a small cube of stone into any shape.
+	\item \spell{Scrying} Spy on the target from a distance.
+	\item \spell{Secure Shelter} Create a sturdy cottage. Persistent.
+	\item \spell{Sending} Instantly deliver a short message anywhere. A recipient can send back a short \mbox{answer}.
+	\item \spell{Solid Fog} Fog blocks vision and slows movement in a large area.
+	\item \spell{Stone Shape} Sculpt a small cube of stone into any shape. Lasting.
 	\item \spell{Stoneskin} A creature gains Armour~3 but running and swimming are impossible.
-	\item \spell{Summon Being} Calls any chosen extraplanar being to our plane. It holds no loyalty to you.
+	\item \spell{Summon Being} Call any chosen extraplanar being to our plane. It holds no loyalty to you.
 	\item \spell{Symbol of Pain} Inscribe a small Rune that causes pain when read. The reader loses d4~STR immediately and must pass a \save{WIL} or be Stunned and scream until passing a \save{WIL} at the end of their turn. Persistent.
 	\item \spell{True Invisibility} A creature can attack and stay Invisible.
-	\item \spell{Wall of Fire} Passing through this large wall causes d10 Fire Damage.
-	\item \spell{Wall of Ice} Creates a large ice wall (12hp, Armour~3) or hemisphere. Can trap creatures inside, unless they pass a \save{DEX}.
+	\item \spell{Wall of Fire} Conjure a large wall of fire. Passing through it causes d10 Fire Damage.
+	\item \spell{Wall of Ice} Create a large ice wall (12hp, Armour~3) or hemisphere. Can trap creatures inside, unless they pass a \save{DEX}. Lasting.
 \end{enumerate}
 
 \vfill
@@ -430,41 +432,41 @@ The Referee may provide Mystics with a list of Spells for their Tome or use the 
 \def \spellcircle {5}
 \begin{enumerate}
 	\item \spell{Alter Fate} Target's next roll is adjusted by $\pm$d12 but cannot exceed the original die roll range.
-	\item \spell{Baleful Polymorph} \save{STR} or transforms a creature into a harmless animal permanently.
-	\item \spell{Banish} \save{WIL} or a creature returns to its native plane of existence. If a creature is native to the current plane, it disappears for d6 minutes and then returns safely.
-	\item \spell{Blight} Drains life from d12 living targets for d12 Damage each. When targeting plants, roll d12 Damage twice and pick the biggest result.
+	\item \spell{Baleful Polymorph} Turn a creature that fails a~\save{STR} into a harmless animal. Lasting.
+	\item \spell{Banish} \save{WIL} or a creature returns to its native plane of existence. If a creature is native to the current plane, it disappears for d6 turns and then returns safely.
+	\item \spell{Blight} Drain life from d12 living targets for d12 Damage each. When targeting plants, roll d12 Damage twice and pick the biggest result.
 	\item \spell{Bloody Gossamer} Fill a large area shaped at your design with a dense web of invisible razor-sharp strings. Anyone trying to move or act within it must pass a \save{DEX} or take d10 Damage and end their turn immediately.
-	\item \spell{Break Enchantment} Frees from enchantments, alterations, curses, and petrification by touch.
-	\item \spell{Cloudkill} You can slowly move this small cloud on the ground. Living creatures staying within suffer d6 STR Loss on a failed \save{STR}.
+	\item \spell{Break Enchantment} Touch to free from curses, alterations, enchantments, and petrification.
+	\item \spell{Cloudkill} Conjure a small cloud, slowly moving it along the ground. Living creatures within must pass a \save{STR} each turn or lose d6 STR.
 	\item \spell{Cone of Cold} d12 Cold Damage to everyone within a large cone.
-	\item \spell{Contact Other Plane} Lets you ask a question of an extraplanar entity. \save{WIL} or lose d6~WIL.
+	\item \spell{Contact Other Plane} Ask one question of an extraplanar entity. \save{WIL} or lose d6~WIL.
 	\item \spell{Control Water} Raise, lower, or part water.
 	\item \spell{Disintegrate} d12 Damage ignoring Armour. On a failed Critical Damage Save, a creature is turned to dust. Objects up to the size of an elephant are destroyed completely at 0hp.
 	\item \spell{Dominate Person} \save{WIL} or a humanoid is controlled telepathically. The Save is repeated each time the target is harmed.
-	\item \spell{Feeblemind} \save{WIL} or drop to WIL~0 on touch.
-	\item \spell{Hermit's Company} Summon your double. It is incapable of magic, cannot harm or disobey you, and is always in a great mood. Any Damage done to one of you is suffered by both. \mbox{Persistent.}
-	\item \spell{Incinerate} Set one target on fire. Deals d12 Fire Damage immediately and at the end of each next turn until a \save{DEX} is passed or any other way to put out the flames is found.
+	\item \spell{Feeblemind} A creature that you touch must pass a \save{WIL} or drop to WIL~0.
+	\item \spell{Hermit's Company} Conjure your double, which is incapable of magic, cannot harm or disobey you, and is always in a great mood. Any Damage done to one of you is suffered by both. \mbox{Persistent.}
+	\item \spell{Incinerate} Set one target on fire, dealing d12 Fire Damage immediately and at the end of each next turn until a \save{DEX} is passed or any other way to put out the flames is found.
 	\item \spell{Interposing Hand} A hand blocks 5d6hp of Damage from one opponent.
 	\item \spell{Major Creation} Create an item of stone and metal. Persistent.
 	\item \spell{Mass Suggestion} \save{WIL} or creatures are compelled to follow the proclaimed course of action. Saves against suggestions that are harmful to the targets are rolled with Advantage.
 	\item \spell{Mystic's Faithful Hound} A phantom dog can guard or attack and will never leave the caster's vicinity. WIL~15, 3d6hp, d8~Bite. Persistent.
-	\item \spell{Mystic's Private Sanctum} Creates an illusion that prevents anyone from viewing or scrying an area. Persistent.
-	\item \spell{Mystic's Saving Grace} When the target takes Damage, you can choose to take it instead, ending this Spell. At 0hp it acts like a Spell casting Damage, targeting your WIL. Persistent.
-	\item \spell{Passwall} Creates a passage through a wooden or stone wall while the Spell lasts.
-	\item \spell{Perfect Weapon} Summon a melee (d10/d12) or ranged (d10) weapon that ignores all supernatural resistances. It disappears after rolling maximum Damage. Persistent.
+	\item \spell{Mystic's Private Sanctum} Create an illusion that prevents anyone from viewing or scrying an area. Persistent.
+	\item \spell{Mystic's Saving Grace} Choose a target. When it takes Damage, you can choose to take that Damage instead, ending this Spell. At 0hp it targets your WIL like Spellburn. Persistent.
+	\item \spell{Passwall} Create a passage through a wooden or stone wall while the Spell lasts.
+	\item \spell{Perfect Weapon} Conjure a melee (d10/d12) or ranged (d10) weapon that ignores all supernatural resistances. It disappears after rolling maximum Damage. Persistent.
 	\item \spell{Permutation} A willing target suffers \mbox{d4 to d12} Ability Score Loss, and another one restores as much of any Ability Score Loss. The die, \mbox{Abilities}, and targets are chosen by you.
-	\item \spell{Petrify} \save{STR} or the target is permanently transformed into a statue.
-	\item \spell{Planar Binding} Traps an extraplanar creature that fails a \save{WIL} until it performs a task.
+	\item \spell{Petrify} \save{STR} or the target is permanently transformed into a statue. Lasting.
+	\item \spell{Planar Binding} Trap an extraplanar creature that fails a \save{WIL} until it performs a task.
 	\item \spell{Planar Gate} Open a gate to another reality that works in both directions.
 	\item \spell{Prying Eyes} d6 floating eyes scout for you.
-	\item \spell{Secret Chest} Hides an expensive chest in the extraplanar space; you retrieve it at will.
+	\item \spell{Secret Chest} Hide an expensive chest in extraplanar space; you retrieve it at will. Persistent.
 	\item \spell{Symbol of Sleep} Inscribe a Rune that puts the reader who failed a \save{WIL} into a magical sleep that lasts as long as this Spell. Persistent.
-	\item \spell{Telekinesis} Moves an object, attacks a creature, or hurls an object or creature. Damage \mbox{depends} on the object's size; thrown creatures take appropriate falling Damage.
-	\item \spell{Telepathic Bond} Creates a link that lets allies communicate. All targets must be in your vicinity at the moment of casting. \mbox{Persistent.}
-	\item \spell{Teleport} Instantly transports you to a known location up to 100 miles away.
-	\item \spell{Transmute Earth} Mud to rock or rock to mud.
-	\item \spell{Wall of Force} A large invisible wall is immune to Damage. Lasts for d6 minutes.
-	\item \spell{Wall of Stone} Creates a large stone wall (16hp, Armour~8) that can be shaped.
+	\item \spell{Telekinesis} Move an object, attack a creature, or hurl an object or creature. Damage \mbox{depends} on the object's size; thrown creatures take appropriate falling Damage.
+	\item \spell{Telepathic Bond} Create a link that lets allies communicate. All targets must be in your vicinity at the moment of casting. \mbox{Persistent.}
+	\item \spell{Teleport} Instantly teleport yourself to a known location up to 100 miles away.
+	\item \spell{Transmute Earth} Mud to rock or back. Lasting.
+	\item \spell{Wall of Force} Conjure a large invisible wall immune to Damage. Lasts for d6 turns.
+	\item \spell{Wall of Stone} Create a large stone wall (16hp, Armour~8) that can be shaped. Lasting.
 \end{enumerate}
 
 \vfill

@@ -120,13 +120,47 @@ Changelog
 
 #### Part 4
 
+* Clarified wording of magic casting rules and spells.
+* New "tag": Lasting changes that stay in the world even after the spell ends.
+* Dispelling Persistent effects now done with Disadvantage if your Mystic Level is lower.
+* Specified area, sphere, cone, line, and wall parameters.
+
 ##### Cantrips
 * Guided Strike: clarified wording - affects this turn's attack
 * Jinx: clarified wording - affects next turn's attack
+* Mending: Lasting
+
+##### Circle 1
+* Erase: Lasting
+* Grease: specified slipping rule
 
 ##### Circle 2
+* Acid Arrow: specified washing off rule
+* False Life: minutes -> turns
 * Flaming Sphere: now deals d4 Fire damage to all adjacent without Save
 * Touch of Idiocy: WIL Loss increased to d6
+
+##### Circle 3
+* Lightning Bolt: medium line
+* Shrink Item: Persistent
+* Sleet Storm: specified slipping rule
+* Tiny Hut: lasts for a day
+* Wind Wall: medium wall
+
+##### Circle 4
+* Polymorph: Lasting
+* Secure Shelter: Persistent
+* Stone Shape: Lasting
+* Wall of Ice: Lasting
+
+##### Circle 5
+* Baleful Polymorph: Lasting
+* Banish: minutes -> turns
+* Petrify: Lasting
+* Secret Chest: Persistent
+* Transmute Earth: Lasting
+* Wall of Force: minutes->turns
+* Wall of Stone: Lasting
 
 #### Part 6
 * Changed 1s from a weekly wage to the daily one
