@@ -116,7 +116,7 @@ Changelog
 * Property: expanded the list and adjusted the prices
 
 #### Part 2
-* Alternative Experience Progression: training costs x2 increase
+* Alternative Experience Progression: training costs x2 increase, note regarding Apprentices
 
 #### Part 4
 
@@ -151,7 +151,7 @@ Changelog
 * Polymorph: Lasting
 * Secure Shelter: Persistent
 * Stone Shape: Lasting
-* Wall of Ice: Lasting
+* Wall of Ice: 12hp -> 8hp, Lasting
 
 ##### Circle 5
 * Baleful Polymorph: Lasting
@@ -160,7 +160,7 @@ Changelog
 * Secret Chest: Persistent
 * Transmute Earth: Lasting
 * Wall of Force: minutes->turns
-* Wall of Stone: Lasting
+* Wall of Stone: 16hp -> 10hp, Armour 8 -> Armour 7, Lasting
 
 #### Part 6
 * Changed 1s from a weekly wage to the daily one
