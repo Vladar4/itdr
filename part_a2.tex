@@ -181,20 +181,20 @@ Exchange your money for random equipment rolls. Reroll duplicates. If your Backg
 \vspace*{-2pt}
 \begin{dtable}[lL]
 	\textbf{Money} & \textbf{Equipment} \\
-	%4s	& simple M, 2$\times$gear, 2s \\
-	5s	& simple M, 2$\times$gear, tool, 2s \\
-	6s	& simple M, simple R, 2$\times$gear, tool, 2s \\
+	%4s	& simple M, 2\texttimes{}gear, 2s \\
+	5s	& simple M, 2\texttimes{}gear, tool, 2s \\
+	6s	& simple M, simple R, 2\texttimes{}gear, tool, 2s \\
 	7s	& simple M, shield, 1s \\
 	8s	& simple M, simple R, pet, 1s \\
-	%9s	& simple M, shield, 2$\times$gear, tool, 1s \\
-	%10s	& simple M, simple R, pet, 2$\times$gear, tool, 1s \\
-	10s	& simple M, shield, 2$\times$gear, tool, 2s \\
+	%9s	& simple M, shield, 2\texttimes{}gear, tool, 1s \\
+	%10s	& simple M, simple R, pet, 2\texttimes{}gear, tool, 1s \\
+	10s	& simple M, shield, 2\texttimes{}gear, tool, 2s \\
 	%11s	& simple M, shield, pet \\
 	12s	& simple M, martial R, 1s \\
-	14s	& simple M, light armour, 2$\times$gear, tool, 1s \\
+	14s	& simple M, light armour, 2\texttimes{}gear, tool, 1s \\
 	16s	& simple R, light armour, pet \\
-	%18s	& simple M, martial R, pet, 2$\times$gear, 1s \\
-	%20s	& martial M, shield, 2$\times$gear, tool, 3s \\
+	%18s	& simple M, martial R, pet, 2\texttimes{}gear, 1s \\
+	%20s	& martial M, shield, 2\texttimes{}gear, tool, 3s \\
 	%22s & martial M, simple R, light armour, 1s \\
 \end{dtable}
 Additionally, you have simple clothes, a backpack, basic camping equipment, six torches, and three days' rations.
@@ -631,6 +631,8 @@ Roll d8 die d4 times to choose which tables to use. Reroll duplicates. Then use 
 
 %\noindent~\vspace{1.3ex}\\
 %\header{5. Locomotion}
+\bgroup
+\renewcommand{\arraystretch}{1}
 \begin{dtable}[cLcL]
 	\textbf{d20} & \textbf{5. Locomotion} & \textbf{d20} & \textbf{5. Locomotion} \\
 	1	&	aquatic	&	11	&	jumping	\\
@@ -702,7 +704,8 @@ Roll d8 die d4 times to choose which tables to use. Reroll duplicates. Then use 
 	8	&	\vtop{\hbox{\strut crustacean,} \hbox{\strut myriapod}}	&	18	&	rodent, rabbit, hedgehog, mole, shrew, etc.	\\
 	9	&	dog-like	&	19	&	chimeric\note	\\
 	10	&	fish	&	20	&	shape-shifting\note	\\
-	\end{dtable}
+\end{dtable}
+\egroup
 
 \notetext{Roll two more times.}
 

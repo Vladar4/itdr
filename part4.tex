@@ -70,7 +70,7 @@ If needed, Mystics can activate a Scroll like a \textbf{Signature} Spell, even i
 \subparagraph{Lasting Changes} and summoned beings remain.
 
 \index{Spells!persistent effects}
-\subparagraph{Persistent Effects} last as long as you wish or until you cast the same Spell or Cantrip again. You can sustain up to \textbf{2~$\times$~Mystic Level} simultaneously.
+\subparagraph{Persistent Effects} last as long as you wish or until you cast the same Spell or Cantrip again. You can sustain up to \textbf{2~\texttimes{}~Mystic Level} simultaneously.
 
 
 \index{Spells!dispel}
@@ -124,6 +124,7 @@ If not specified, the Spell affects a single target that you can see in your vic
 \vfill
 
 \begin{dbox}
+\renewcommand{\arraystretch}{1}
 \subsection*{Random Spells}
 \phantomsection
 \label{random_spells}
@@ -150,11 +151,10 @@ If not specified, the Spell affects a single target that you can see in your vic
 	2,6  & 12 & 4,6 & 24 & 6,6 & 36 \\
 \end{dtable}
 
-\skipline[0.25\baselineskip]
 \settowidth{\tmplen}{\textbf{Random 40 Spells}\quad}
-\skipline[0.1\baselineskip]
+\skipline[0.25\baselineskip]
 \subparagraph{Random 40 Spells}\quad
-{\setlength{\fboxsep}{1pt}\colorbox{dColor1}{\makebox[\dimexpr\linewidth-\tmplen][l]{~(d4~$-$~1)~$\times$10~+~d10}}}
+{\setlength{\fboxsep}{1pt}\colorbox{dColor1}{\makebox[\dimexpr\linewidth-\tmplen+2pt][l]{\strut~(d4~\textminus{}~1)~\texttimes{}10~+~d10}}}
 
 \skipline[0.75\baselineskip]
 \header{Random 48 Spells}\vspace*{1ex}
@@ -181,6 +181,7 @@ If not specified, the Spell affects a single target that you can see in your vic
 \end{dtable}
 \end{dbox}
 
+\vfill
 \break
 
 The Referee may provide Mystics with a list of Spells for their Tome or use the examples below. This is far from all Spells that exist in the world, the vast majority of which are unknown to any single person.
@@ -292,7 +293,7 @@ The Referee may provide Mystics with a list of Spells for their Tome or use the 
 	\item \spell{Darkvision} See in natural darkness in your vicinity.
 	\item \spell{Deafness} Deafen everyone in a medium area.
 	\item \spell{Detect Thoughts} Listen to the surface thoughts of a target that fails a \save{WIL}.
-	\item \spell{False Life} Regain any lost STR, but it vanishes again in d6 turns or if you cast another Spell.
+	\item \spell{False Life} Regain any lost STR, but it vanishes again in 2d6 turns or if you cast another Spell.
 	\item \spell{Flaming Sphere} Create a rolling ball of fire, d4 Fire Damage to all adjacent. Each turn you can choose the direction of its movement. After dealing its Damage, it stops for this turn.
 %v2.4	\item \spell{Flaming Sphere} Create a rolling ball of fire, d8 Fire Damage on a failed \save{DEX}. Each turn you can choose the direction of its movement. After dealing its Damage, it stops for this turn.
 	\item \spell{Fog Cloud} Fog obscures vision over a large area. Ranged attacks through it are Impaired.
@@ -431,9 +432,9 @@ The Referee may provide Mystics with a list of Spells for their Tome or use the 
 \index{Spells!\nth{5} Circle}
 \def \spellcircle {5}
 \begin{enumerate}
-	\item \spell{Alter Fate} Target's next roll is adjusted by $\pm$d12 but cannot exceed the original die roll range.
+	\item \spell{Alter Fate} Target's next roll is adjusted by \textpm{}d12 but cannot exceed the original die roll range.
 	\item \spell{Baleful Polymorph} Turn a creature that fails a~\save{STR} into a harmless animal. Lasting.
-	\item \spell{Banish} \save{WIL} or a creature returns to its native plane of existence. If a creature is native to the current plane, it disappears for d6 turns and then returns safely.
+	\item \spell{Banish} \save{WIL} or a creature returns to its native plane of existence. If a creature is native to the current plane, it disappears for 2d6 turns and then returns safely.
 	\item \spell{Blight} Drain life from d12 living targets for d12 Damage each. When targeting plants, roll d12 Damage twice and pick the biggest result.
 	\item \spell{Bloody Gossamer} Fill a large area shaped at your design with a dense web of invisible razor-sharp strings. Anyone trying to move or act within it must pass a \save{DEX} or take d10 Damage and end their turn immediately.
 	\item \spell{Break Enchantment} Touch to free from curses, alterations, enchantments, and petrification.
@@ -465,7 +466,7 @@ The Referee may provide Mystics with a list of Spells for their Tome or use the 
 	\item \spell{Telepathic Bond} Create a link that lets allies communicate. All targets must be in your vicinity at the moment of casting. \mbox{Persistent.}
 	\item \spell{Teleport} Instantly teleport yourself to a known location up to 100 miles away.
 	\item \spell{Transmute Earth} Mud to rock or back. Lasting.
-	\item \spell{Wall of Force} Conjure a large invisible wall immune to Damage. Lasts for d6 turns.
+	\item \spell{Wall of Force} Conjure a large invisible wall immune to Damage. Lasts for 2d6 turns.
 	\item \spell{Wall of Stone} Create a large stone wall (10hp, Armour~7) that can be shaped. Lasting.
 \end{enumerate}
 

@@ -136,7 +136,7 @@ Changelog
 
 ##### Circle 2
 * Acid Arrow: specified washing off rule
-* False Life: minutes -> turns
+* False Life: d6 minutes -> 2d6 turns
 * Flaming Sphere: now deals d4 Fire damage to all adjacent without Save
 * Touch of Idiocy: WIL Loss increased to d6
 
@@ -155,11 +155,11 @@ Changelog
 
 ##### Circle 5
 * Baleful Polymorph: Lasting
-* Banish: minutes -> turns
+* Banish: d6 minutes -> 2d6 turns
 * Petrify: Lasting
 * Secret Chest: Persistent
 * Transmute Earth: Lasting
-* Wall of Force: minutes->turns
+* Wall of Force: d6 minutes -> 2d6 turns
 * Wall of Stone: 16hp -> 10hp, Armour 8 -> Armour 7, Lasting
 
 #### Part 6

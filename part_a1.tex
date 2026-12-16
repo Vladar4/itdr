@@ -100,7 +100,7 @@ Effects of an injury could be fixed by Healing.
 	8--9	& \textbf{Concussion.} Disadv. on \saves{WIL}.\\
 	10--11	& \textbf{Cracked rib.} Disadv. on \saves{DEX}.\\
 	12--13	& \textbf{Torn muscle.} Disadv. on \saves{STR}.\\
-	14--15	& \textbf{Broken gear.} Order: shield $\rightarrow$ armour $\rightarrow$ weapon. Fixing gear costs half its price.\\
+	14--15	& \textbf{Broken gear.} Order: shield \textrightarrow\ armour \textrightarrow\ weapon. Fixing gear costs half its price.\\
 	16		& \textbf{Fractured skull.} d6 WIL Loss.\\
 	17		& \textbf{Broken ribs.} d6 DEX Loss.\\
 	18		& \textbf{Internal bleeding.} d6 STR Loss.\\
@@ -144,7 +144,7 @@ Heal one Ability Score Loss or a~non-magical ailment. Your reputation improves.
 	\item Halve all costs if you live in your own house.
 \end{itemize}
 
-Advancing to a new Experience Level usually takes \textbf{d4 weeks $\times$ new Level value} of downtime.
+Advancing to a new Experience Level usually takes \textbf{d4 weeks \texttimes\ new Level value} of downtime.
 
 
 
@@ -157,8 +157,10 @@ You can \textbf{lift} a maximum load equal to your STR squared (in pounds), walk
 
 \def\halfsp{\hspace*{\widthof{\sfrac{1}{2}}}}
 
+\bgroup
+\renewcommand{\arraystretch}{1}
 \begin{dtable}[rrRr]
-	\textbf{STR} & \textbf{Carry (\sfrac{1}{2}), lb} & \textbf{Lift, lb} & \textbf{Drag ($\times$2), lb} \\
+	\textbf{STR} & \textbf{Carry (\sfrac{1}{2}), lb} & \textbf{Lift, lb} & \textbf{Drag (\texttimes{}2), lb} \\
 	1	&	\sfrac{1}{2}\halfsp	&	1		&	2		\\
 	2	&	2\halfsp			&	4		&	8		\\
 	3	&	4\sfrac{1}{2}		&	9		&	18		\\
@@ -180,6 +182,7 @@ You can \textbf{lift} a maximum load equal to your STR squared (in pounds), walk
 	19	&	180\sfrac{1}{2}		&	361		&	722		\\
 	20	&	200\halfsp			&	400		&	800		\\
 \end{dtable}
+\egroup
 
 1~lb equals 50g, 500s, or 500p in weight.
 %1~lb equals 100 gold guilders, 1000 silver shillings, or 1000 copper pennies in weight.
@@ -253,6 +256,8 @@ Some especially shocking experiences might leave a permanent mark on the charact
 
 When Mystics fail their Critical Spellburn Save, they suffer a Mishap. Other dangerous \mbox{interactions} with magic (improper use of a magical device, casting Spells inside an anti-magic zone, destruction of a~magic item, etc.) might lead to a Mishap as well.
 
+\bgroup
+\renewcommand{\arraystretch}{1}
 \begin{dtable}[cL]
 	\textbf{d100} & \textbf{Mishap} \\
 	1--4	&	You exude a strong smell for a day. (d4) 1:~mint, 2:~garlic, 3:~vinegar, 4:~sulphur.	\\
@@ -288,6 +293,7 @@ When Mystics fail their Critical Spellburn Save, they suffer a Mishap. Other dan
 	91	&	You grow gills.	\\
 	92	&	Your feet turn into hooves.	\\
 \end{dtable}
+\egroup
 \begin{dtable}[cL]
 \textbf{d100} & \textbf{Mishap} \\
 	93	&	Your nails grow into sharp talons (bonus d6 unarmed Damage die).	\\
@@ -344,7 +350,7 @@ Basic magic equipment can be created by a Mystic by spending the required amount
 
 \subparagraph{Focus:} 10s in resources, d4 days, a suitable item.
 
-\subparagraph{Scroll:} 20s $\times$ Circle in resources, d4 days $\times$ Circle. Successful on X-in-6, \mbox{X = 1 + Mystic Level -- Circle}, resources are lost either way. (Designing a new Spell, if the Referee allows it, costs and takes at least $\times$10 as much and requires some rare ingredients.)
+\subparagraph{Scroll:} 20s \texttimes\ Circle in resources, d4 days \texttimes\ Circle. Successful on X-in-6, \mbox{X = 1 + Mystic Level -- Circle}, resources are lost either way. (Designing a new Spell, if the Referee allows it, costs and takes at least \texttimes{}10 as much and requires some rare ingredients.)
 
 \subparagraph{Tome} is a collection of Scrolls bound together for convenience. Binding a new one costs 10s and takes a day. Attaching additional Scrolls to a Tome is free.
 
@@ -363,6 +369,8 @@ If you want to allow experience for pets, do it \textbf{once}, when a pet surviv
 
 While seafaring or travelling through inhospitable land it might be important to know the amount and weight of the rations required in your journey.
 
+\bgroup
+\renewcommand{\arraystretch}{1}
 \vspace*{-0.5ex}
 \begin{dtable}[Lllll]
 	\textbf{Daily ration} & \textbf{Cost} & \textbf{Food} & \multicolumn{2}{l}{\textbf{Water}} \\
@@ -370,6 +378,7 @@ While seafaring or travelling through inhospitable land it might be important to
 	Horse	& 1p	& 20~lb	& 5~gal	& (40~lb) \\
 	Elephant& 1s	& 200~lb& 50~gal& (400~lb) \\
 \end{dtable}
+\egroup
 
 Lack of rations prohibits Resting and Healing. A day without enough water or a week without enough food results in d4 STR Loss.
 
@@ -379,20 +388,23 @@ Lack of rations prohibits Resting and Healing. A day without enough water or a w
 \index{Resources}
 
 \vspace*{-0.5ex}
+\bgroup
+\renewcommand{\arraystretch}{1}
 \begin{dtable}[clcL]
 	\textbf{Amount} & \textbf{Description} & \textbf{Average} & \textbf{Price} \\
-	1 & running out	& 1		& $\times$~1 \\
-	2 & low			& 3		& $\times$~d6 \\
-	3 & enough~{\em(default)}	& 5		& $\times$~2d6 \\
-	4 & plenty		& 8		& $\times$~3d6 \\
-	5 & excess		& 14	& $\times$~4d6 \\
+	1 & running out				& 1	& \texttimes{}~1 \\
+	2 & low						& 3	& \texttimes{}~d6 \\
+	3 & enough~{\em(default)}	& 5	& \texttimes{}~2d6 \\
+	4 & plenty					& 8	& \texttimes{}~3d6 \\
+	5 & excess					& 14& \texttimes{}~4d6 \\
 \end{dtable}
+\egroup
 
 Each time you \textbf{spend} a resource (or after combat for ammo), roll a d6. If you roll \textbf{over} the \textbf{Amount}, decrease it by one. On zero the resource is depleted.
 
 If you \textbf{scavenge} for a resource, roll a d6. If you roll \textbf{over} the \textbf{Amount}, increase it by one (up to 5). With expertise in this, roll twice, taking the higher result.
 
-When \textbf{buying} resources to increase the \textbf{Amount} by one (up to 5), pay its price multiplied by your \mbox{current Amount~$\times$~d6.} One piece of \textbf{ammo} costs \textbf{1p}.
+When \textbf{buying} resources to increase the \textbf{Amount} by one (up to 5), pay its price multiplied by your \mbox{current Amount~\texttimes{}~d6.} One piece of \textbf{ammo} costs \textbf{1p}.
 
 %\vfill
 
@@ -402,16 +414,19 @@ When \textbf{buying} resources to increase the \textbf{Amount} by one (up to 5),
 
 A chance to find a buyer for a pricey object is \mbox{X-in-6} based on its cost and the settlement. You can repeat the search in the same settlement after d6 months.
 
+\bgroup
+\renewcommand{\arraystretch}{1}
 \begin{dtable}[lLLLLLl]
 	\textbf{gold:} &	\textbf{<1} & \textbf{1+} & \textbf{10+} & \textbf{100+} & \textbf{1k+} & \textbf{10k+} \\
 	Village	& 2	& 1		& ---	& ---	& ---	& --- \\
 	Town	& 4 & 3		& 2		& 1		& ---	& --- \\
 	City	& 6	& 5		& 4		& 3		& 2		& 1 \\
 \end{dtable}
+\egroup
 
 After finding a buyer, make a WIL Save. On a failed save, you sell for a \sfrac{1}{4} price. If you roll under your WIL Score by 10 or more, you sell for a full price, otherwise you sell for a \sfrac{1}{2} price. The chance of barter instead of monetary exchange is (6--X)-in-6.
 
-\subparagraph{Selling Magic Items} will have a higher chance of barter, while search roll and \save{WIL} are rolled at Disadvantage. Price for Scrolls is d10s~$\times$~Circle, consumables: d10$\times$10s~$\times$~Circle, wands and rods: d10g~$\times$~Circle, other items --- on a case-by-case \mbox{basis.}
+\subparagraph{Selling Magic Items} will have a higher chance of barter, while search roll and \save{WIL} are rolled at Disadvantage. Price for Scrolls is d10s~\texttimes{}~Circle, consumables: d10\texttimes{}10s~\texttimes{}~Circle, wands and rods: d10g~\texttimes{}~Circle, other items --- on a case-by-case \mbox{basis.}
 
 
 \enlargethispage{1pt}
@@ -429,9 +444,9 @@ After finding a buyer, make a WIL Save. On a failed save, you sell for a \sfrac{
 \index{Walls}
 \index{Roads}
 
-\vspace*{-0.5ex}
+\vspace*{-0.5\baselineskip}
 \begin{dtable}[lLrr]
-	\multicolumn{2}{l}{~} & \multicolumn{2}{c}{\textbf{Base Cost, g}} \\
+	\multicolumn{2}{l}{~} & \multicolumn{2}{c}{\textbf{\quad{}Base Cost, g}} \\
 	\multicolumn{2}{l}{\textbf{Structure}} & \textbf{Wood} & \textbf{Stone} \\
 	\multicolumn{2}{l}{Bridge, 100ft}					& 10	& 250 \\
 	\multicolumn{2}{l}{Building, 1 floor, P=100~ft}		& 5 	& 50 \\
@@ -444,7 +459,7 @@ After finding a buyer, make a WIL Save. On a failed save, you sell for a \sfrac{
 	\hline
 	\multicolumn{2}{l}{Dungeon, 10~ft cube}				& 1 (earth) & 20 (rock) \\
 	\multicolumn{2}{l}{Moat, 100~ft}					& 5 (earth) & 100 (rock) \\
-	Road, 1~mile	& \multicolumn{3}{L}{10, 20, 50 on Clear, Rugged, \mbox{or Difficult terrain accordingly}} \\
+	Road, 1~mile	& \multicolumn{3}{L}{\pcell{10, 20, 50 on Clear, Rugged,\\or Difficult terrain accordingly}} \\
 \end{dtable}
 {\em (P --- external perimeter of the building.)}
 
@@ -537,6 +552,8 @@ Lacking \textbf{1~TS} to finish the last leg, you can complete it regardless. La
 %\rotatebox{90}{\textbf{Terrain}}
 
 \bgroup
+\renewcommand{\arraystretch}{1}
+\bgroup
 \tabcolsep=4.5pt%2.5pt
 \begin{dtable}[cLccc]
 	\multicolumn{2}{l}{\textbf{Travel\hfill Terrain:}}
@@ -548,7 +565,7 @@ Lacking \textbf{1~TS} to finish the last leg, you can complete it regardless. La
 	\multicolumn{2}{l}{Elephant\note[2]}& \textbf{8} & \textbf{9} & \textbf{12} \\
 	\multicolumn{2}{l}{Vehicles}		& \textbf{6} & \textbf{9} & \textbf{12} \\
 	\hline
-	\cellcolor{dColor1}	& Road			& $-$1	& $-$2	& $-$3 \\
+	\cellcolor{dColor1}	& Road	& \textminus{}1	& \textminus{}2	& \textminus{}3 \\
 					& Minor hindrance	& +1	& +2	& +3 \\
 	\multirow{-3}{*}{\cellcolor{dColor1}\rotatebox{90}{\textbf{Mod.}}}
 					& Major hindrance	& +2	& +4	& +6 \\
@@ -558,8 +575,8 @@ Lacking \textbf{1~TS} to finish the last leg, you can complete it regardless. La
 \tvspace
 
 \begin{itemize}
-	\item[{\note[1]}] \textbf{Camel:} $-$2~TS off-road in a~desert;
-	\item[{\note[2]}] \textbf{Elephant:} $-$3~TS off-road in a~forest.
+	\item[{\note[1]}] \textbf{Camel:} \textminus{}2~TS off-road in a~desert;
+	\item[{\note[2]}] \textbf{Elephant:} \textminus{}3~TS off-road in a~forest.
 \end{itemize}
 
 \tvspace
@@ -608,11 +625,14 @@ Lacking \textbf{1~TS} to finish the last leg, you can complete it regardless. La
 	Carriage& 2	& 2000~lb	& 8	& 60s \\
 	Wagon	& 4	& 4000~lb	& 16& 1g \\
 \end{dtable}
+\egroup
 
 \break
 
 \subparagraph{Going Astray} is possible when traversing obscured or unfamiliar terrain, in dense fog or heavy rain, etc. If you have some advantage in navigation, roll a \textbf{d8}; otherwise, roll a \textbf{d6} for every such \travelunit{1}-mile leg/hex:
 
+\bgroup
+\renewcommand{\arraystretch}{1}
 \begin{dtable}[cL]
 	\textbf{Roll} & \textbf{Outcome} \\
 	1	& Veer off up to 120\textdegree (1--2 hexes left or right). \\
@@ -620,6 +640,7 @@ Lacking \textbf{1~TS} to finish the last leg, you can complete it regardless. La
 	3	& Double the travel cost for this leg/hex. \\
 	\hspace*{\widthof{+}}4+	& On course. \\
 \end{dtable}
+\egroup
 
 \subparagraph{Horizon} is 3 miles away at sea level, 6 miles at 25~ft (roof, hill), and over 12 miles at 100~ft (ship's mast, treetop, tower). The landscape can obstruct the view. Tall objects can be seen behind the horizon.
 
@@ -714,6 +735,8 @@ Keep in mind that different climates might require adjusting the tables. For exa
 To decide for how many hours or days the current weather persists, choose an appropriate die from d4 to d12, depending on the climate and weather type.
 
 \vfill
+\bgroup
+\renewcommand{\arraystretch}{1}
 \begin{dtable}[cL|cl]
 	\textbf{d20} & \textbf{Sky} & \textbf{d20} & \textbf{Sky} \\
 	1--4 & clear	& 13--14 & drizzle or fog \\
@@ -722,12 +745,15 @@ To decide for how many hours or days the current weather persists, choose an app
 \end{dtable}
 
 \vfill
-\begin{dtable}[cl|cl]
+\bgroup
+\setlength{\tabcolsep}{5pt}
+\begin{dtable}[cl|cL]
 	\textbf{d6} & \textbf{Temperature} & \textbf{d8} & \textbf{Wind \mbox{Direction}} \\
-	1	& colder than usual&1--3& adverse \\
-	2--5& normal&4--5& side \\
-	6	& warmer than usual&6--8& favourable \\
+	1	& colder than usual	& 1--3 & adverse \\
+	2--5& normal			& 4--5 & side \\
+	6	& warmer than usual	& 6--8 & favourable \\
 \end{dtable}
+\egroup
 
 When following the prevailing wind's direction, roll 2d8 and take the higher result; when going against it --- take the lower one.
 
@@ -737,11 +763,11 @@ When following the prevailing wind's direction, roll 2d8 and take the higher res
 \begin{dtable}[cLcc]
 	~ & \textbf{Wind} & \multicolumn{2}{c}{\textbf{Sailing Multiplier}} \\
 	\textbf{d20} & \textbf{Force} & \textbf{Adverse or Side} & \textbf{Favourable} \\
-	1--2	& calm		& $\times$0 & $\times$0 \\
-	3--6	& breeze	& $\times$\sfrac{1}{3}	& $\times$\sfrac{1}{2} \\
-	7--14	& average	& $\times$\sfrac{1}{2}	& $\times$1 \\
-	15--18	& strong	& $\times$\sfrac{2}{3}	& $\times$1\sfrac{1}{2} \\
-	19--20	& gale		& $\times$0	& $\times$2 \\
+	1--2	& calm		& \texttimes{}0				& \texttimes{}0 \\
+	3--6	& breeze	& \texttimes{}\sfrac{1}{3}	& \texttimes{}\sfrac{1}{2} \\
+	7--14	& average	& \texttimes{}\sfrac{1}{2}	& \texttimes{}1 \\
+	15--18	& strong	& \texttimes{}\sfrac{2}{3}	& \texttimes{}1\sfrac{1}{2} \\
+	19--20	& gale		& \texttimes{}0				& \texttimes{}2 \\
 \end{dtable}
 
 \vfill
@@ -756,6 +782,7 @@ Ships exposed to gale in open sea roll for Gale Damage every 6 hours.
 	5--6& \textbf{Overboard.} Lost d6 crew members. \\
 	7--8& \textbf{All is fine.} \\
 \end{dtable}
+\egroup
 
 \vfill
 
@@ -768,7 +795,7 @@ Ships exposed to gale in open sea roll for Gale Damage every 6 hours.
 
 \index{Holding Breath}
 \index{Breathing|see {Holding Breath}}
-\subparagraph{Holding Breath} is possible for STR/3 turns (round up), $\times$2 for trained divers. Turns spent on swimming or other activities count for two. Take d6~Damage ignoring Armour for each extra turn not breathing.
+\subparagraph{Holding Breath} is possible for STR/3 turns (round up), \texttimes{}2 for trained divers. Turns spent on swimming or other activities count for two. Take d6~Damage ignoring Armour for each extra turn not breathing.
 
 \break
 
@@ -779,6 +806,8 @@ Ships exposed to gale in open sea roll for Gale Damage every 6 hours.
 Flying creatures travel for \textbf{8~hours/day} before resting for the night. Flying magic items have the energy to function for the same daily amount of time.
 
 \index{Mounts}
+\bgroup
+\renewcommand{\arraystretch}{1}
 \begin{dtable}[llCCC]
 	\textbf{Mount} & \textbf{Example} & \textbf{Miles} & \textbf{Hexes} & \textbf{Riders} \\
 	Small				& pixie		& \travelunit{6}  & 6  &---\\
@@ -806,6 +835,7 @@ Full speed is only possible with \sfrac{1}{2}~of riders or less. Otherwise, the 
 	Balloon	& \travelunit{6} & 6 & 1 & 1~t & 25g \\
 	Airship	& \travelunit{6} & 6 & 10& 10~t& 200g \\
 \end{dtable}
+\egroup
 
 %\subparagraph{Balloons} always follow the wind direction. Every 2 hours of travel you may change altitude to catch a~preferable wind (roll for a new wind direction).
 
@@ -822,10 +852,10 @@ Full speed is only possible with \sfrac{1}{2}~of riders or less. Otherwise, the 
 Each \textbf{combat turn (half-minute)}, characters can move up to \textbf{\basemove~feet}, adjusted for the following:
 \vspace{-0.2ex}
 \begin{itemize}
-	\item \textbf{$\pm$10~feet} for clear or difficult terrain;
-	\item \textbf{$\pm$10~feet} for each point of cost modifiers;
-	\item \textbf{$\times$2} when forgoing any actions this turn;
-	\item \textbf{$\times$\sfrac{1}{2}} when overloaded, cannot jump.
+	\item \textbf{\textpm{}10~feet} for clear or difficult terrain;
+	\item \textbf{\textpm{}10~feet} for each point of cost modifiers;
+	\item \textbf{\texttimes{}2} when forgoing any actions this turn;
+	\item \textbf{\texttimes{}\sfrac{1}{2}} when overloaded, cannot jump.
 \end{itemize}
 
 \textbf{Jumping} over \sfrac{1}{2} of the base move (over \sfrac{1}{4} from a standing position) requires a \save{STR}. Jump distance is subtracted from this turn's move.
